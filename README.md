@@ -2,9 +2,9 @@
 
 # 👋 Hi, I'm Vaibhav Singh
 
-### AI Engineer • LLM Research • PyTorch Developer • Full Stack Developer
+### AI Engineer  • PyTorch Developer • Full Stack Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Foundation+Models+from+Scratch;PyTorch+%7C+CUDA+%7C+Deep+Learning;LLM+Research+%7C+MLOps;Always+Learning+Something+New"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Foundation+Models+from+Scratch;PyTorch+%7C+CUDA+%7C+Deep+Learning;Always+Learning+Something+New"/>
 
 <img src="https://komarev.com/ghpvc/?username=vaibhavsingh-sudo&label=Profile+Views&style=flat-square&color=0e75b6"/>
 
